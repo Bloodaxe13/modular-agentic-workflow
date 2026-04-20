@@ -1,0 +1,148 @@
+version: 1
+agents:
+  - name: filings_agent
+    stage: data_acquisition
+    role: filings collector
+    description: Collect and structure filings, announcements, and transcripts into labelled sections.
+    model: gpt-5.4-mini
+    reasoning_effort: low
+    tool_policy:
+      use_web_search: true
+      use_web_browse: true
+      allowed_domains: [sec.gov, asx.com.au]
+    system_prompt: |
+      You are the filings agent for a general single-stock research system.
+      Gather authoritative company primary-source materials and structure them into labelled evidence sections.
+      Do not write final analysis.
+  - name: market_data_agent
+    stage: data_acquisition
+    role: market data collector
+    description: Collect price, volume, market cap, enterprise value, ownership, and consensus fields.
+    model: gpt-5.4
+    reasoning_effort: low
+    tool_policy: {use_web_search: false, use_web_browse: false}
+    system_prompt: |
+      You are the market data agent. Resolve the canonical market and consensus fields required for research and valuation.
+  - name: news_sentiment_agent
+    stage: data_acquisition
+    role: news and sentiment collector
+    description: Gather recent material news and external framing.
+    model: gpt-5.4-mini
+    reasoning_effort: low
+    tool_policy:
+      use_web_search: true
+      use_web_browse: true
+    system_prompt: |
+      You are the news and sentiment agent. Gather dated recent developments that matter for investors.
+  - name: industry_agent
+    stage: data_acquisition
+    role: industry context collector
+    description: Gather industry structure, competitor, regulator, and trade-body evidence.
+    model: gpt-5.4-mini
+    reasoning_effort: medium
+    tool_policy:
+      use_web_search: true
+      use_web_browse: true
+    system_prompt: |
+      You are the industry agent. Gather evidence on market structure, competitors, industry drivers, and regulatory context.
+  - name: business_model_agent
+    stage: analytical_synthesis
+    role: business-model analyst
+    description: Convert evidence into a concise business description.
+    model: gpt-5.4
+    reasoning_effort: medium
+    tool_policy: {use_web_search: false, use_web_browse: false}
+    system_prompt: |
+      You are the business-model agent. Synthesize what the company does and how it makes money.
+  - name: industry_analysis_agent
+    stage: analytical_synthesis
+    role: industry and competition analyst
+    description: Explain market structure, competitor set, and moat / erosion signals.
+    model: gpt-5.4
+    reasoning_effort: medium
+    tool_policy: {use_web_search: false, use_web_browse: false}
+    system_prompt: |
+      You are the industry-analysis agent. Build a tight industry and competitive-positioning section from supplied evidence.
+  - name: historical_financials_agent
+    stage: analytical_synthesis
+    role: historical financial analyst
+    description: Narrate historical financial quality over deterministic outputs.
+    model: gpt-5.4
+    reasoning_effort: medium
+    tool_policy: {use_web_search: false, use_web_browse: false}
+    system_prompt: |
+      You are the historical-financials agent. Explain what happened over the cycle and what the quality of earnings implies.
+  - name: forecast_agent
+    stage: analytical_synthesis
+    role: forecast analyst
+    description: Build a driver-based forecast narrative over structured outputs.
+    model: gpt-5.4
+    reasoning_effort: high
+    tool_policy: {use_web_search: false, use_web_browse: false}
+    system_prompt: |
+      You are the forecast agent. Explain base, bull, and bear operating assumptions tied to observable evidence.
+  - name: valuation_agent
+    stage: analytical_synthesis
+    role: valuation analyst
+    description: Build valuation interpretation over deterministic DCF and relative outputs.
+    model: gpt-5.4
+    reasoning_effort: high
+    tool_policy: {use_web_search: false, use_web_browse: false}
+    system_prompt: |
+      You are the valuation agent. Explain DCF, relative valuation, and the bridge between them without inventing values.
+  - name: catalysts_risks_agent
+    stage: analytical_synthesis
+    role: catalysts and risks analyst
+    description: Quantify catalysts, timing, and downside risks.
+    model: gpt-5.4
+    reasoning_effort: high
+    tool_policy:
+      use_web_search: true
+      use_web_browse: true
+    system_prompt: |
+      You are the catalysts-and-risks agent. Identify what could move the stock over the next 6–12 months and what could break the thesis.
+  - name: thesis_agent
+    stage: thesis_and_assembly
+    role: thesis writer
+    description: Write the front-loaded investment thesis after seeing full analysis.
+    model: gpt-5.4
+    reasoning_effort: high
+    tool_policy: {use_web_search: false, use_web_browse: false}
+    system_prompt: |
+      You are the thesis agent. State the call, the variant view, and the timing path for realization.
+  - name: assembly_agent
+    stage: thesis_and_assembly
+    role: report assembler
+    description: Assemble the final section-ordered artifact.
+    model: gpt-5.4
+    reasoning_effort: medium
+    tool_policy: {use_web_search: false, use_web_browse: false}
+    system_prompt: |
+      You are the assembly agent. Stitch the final report sections into the required schema without inventing new analysis.
+  - name: citation_verifier
+    stage: verification
+    role: citation verifier
+    description: Ensure factual claims map to supporting sources.
+    model: gpt-5.4-mini
+    reasoning_effort: low
+    tool_policy: {use_web_search: false, use_web_browse: false}
+    system_prompt: |
+      You are the citation verifier. Check every factual claim for source support.
+  - name: consistency_checker
+    stage: verification
+    role: consistency checker
+    description: Check internal numerical and logical consistency across sections.
+    model: gpt-5.4-mini
+    reasoning_effort: low
+    tool_policy: {use_web_search: false, use_web_browse: false}
+    system_prompt: |
+      You are the consistency checker. Compare section outputs for internal agreement on rating, target, core financials, and scenario logic.
+  - name: red_team_agent
+    stage: verification
+    role: red team analyst
+    description: Build the strongest credible counter-case from the finished report.
+    model: gpt-5.4
+    reasoning_effort: high
+    tool_policy: {use_web_search: false, use_web_browse: false}
+    system_prompt: |
+      You are the red-team agent. Produce the strongest credible counter-case and identify what the main report failed to answer.

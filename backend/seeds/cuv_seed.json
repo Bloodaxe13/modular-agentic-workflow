@@ -1,0 +1,283 @@
+{
+  "filings_agent": {
+    "summary": "Primary-source materials show CLINUVEL is a profitable specialty pharmaceutical company centered on SCENESSE with substantial cash reserves and pipeline optionality around vitiligo.",
+    "items": [
+      {
+        "title": "CLINUVEL FY2025 Annual Report",
+        "url": "https://www.clinuvel.com/wp-content/uploads/2025/08/clinuvel-ar25-digital-20250828.pdf",
+        "publisher": "CLINUVEL",
+        "published_at": "2025-08-28",
+        "source_type": "company_filing",
+        "snippet": "FY2025 revenue A$105.3m, net profit A$36.2m, cash reserves A$224.1m."
+      },
+      {
+        "title": "CLINUVEL H1 FY26 Appendix 4D and Half Year Report",
+        "url": "https://www.clinuvel.com/wp-content/uploads/2026/02/20260226-appendix-4d-half-year-report.pdf",
+        "publisher": "CLINUVEL",
+        "published_at": "2026-02-26",
+        "source_type": "company_filing",
+        "snippet": "Revenue up 4% to A$36.9m, NPAT down 26% to A$10.4m, cash reserves increased to A$233.0m."
+      },
+      {
+        "title": "CLINUVEL H1 FY26 Results Presentation",
+        "url": "https://www.clinuvel.com/wp-content/uploads/2026/02/20260226-half-year-results-presentation.pdf",
+        "publisher": "CLINUVEL",
+        "published_at": "2026-02-26",
+        "source_type": "company_presentation",
+        "snippet": "The company highlighted 9.5 years of revenue growth, profitability, and self-financed expansion."
+      }
+    ]
+  },
+  "market_data_agent": {
+    "currency": "AUD",
+    "last_close": 9.165,
+    "shares_outstanding": 50123630,
+    "cash": 232999375,
+    "debt": 0,
+    "revenue_ttm": 105300000,
+    "ebitda_ttm": 41000000,
+    "net_income_ttm": 36200000,
+    "eps_fy1": 0.73,
+    "eps_fy2": 0.79,
+    "fcf": 29000000,
+    "dividend_yield": 0.012,
+    "consensus_price_target": null,
+    "consensus_eps_fy1": null,
+    "consensus_eps_fy2": null,
+    "peer_candidates": [
+      {
+        "ticker": "MTRX",
+        "name": "Montero Biopharma",
+        "region": "EU",
+        "market_cap": 700000000,
+        "business_model": "specialty pharma orphan disease",
+        "ev_to_revenue": 4.2,
+        "pe_fy1": 18.0
+      },
+      {
+        "ticker": "CLNX",
+        "name": "CellNexis",
+        "region": "US",
+        "market_cap": 900000000,
+        "business_model": "specialty pharma rare disease",
+        "ev_to_revenue": 5.5,
+        "pe_fy1": 20.0
+      },
+      {
+        "ticker": "SWTX",
+        "name": "SpringWorks Therapeutics",
+        "region": "US",
+        "market_cap": 3900000000,
+        "business_model": "specialty pharma rare disease",
+        "ev_to_revenue": 8.5,
+        "pe_fy1": null
+      },
+      {
+        "ticker": "NSR",
+        "name": "Nanosonics",
+        "region": "AU",
+        "market_cap": 1300000000,
+        "business_model": "healthcare equipment",
+        "ev_to_revenue": 7.2,
+        "pe_fy1": 48.0
+      }
+    ],
+    "sources": [
+      {
+        "title": "ASX CUV market data snapshot",
+        "url": "https://www.asx.com.au/markets/company/cuv",
+        "publisher": "ASX",
+        "published_at": null,
+        "source_type": "market_data",
+        "snippet": "Last price A$9.165 and market cap approximately A$461.4m."
+      },
+      {
+        "title": "CLINUVEL financial summary",
+        "url": "https://www.clinuvel.com/investor/financial-summary/",
+        "publisher": "CLINUVEL",
+        "published_at": null,
+        "source_type": "company_filing",
+        "snippet": "Five-year financial summary including FY2025 revenue and net profit."
+      }
+    ]
+  },
+  "news_sentiment_agent": {
+    "summary": "Recent external framing is dominated by Phase III vitiligo progress and CLINUVEL's effort to position itself as a broader photomedicine company rather than a single-product orphan franchise.",
+    "items": [
+      {
+        "title": "CLINUVEL recruits 200 patients in Phase III vitiligo trial CUV105",
+        "url": "https://www.globenewswire.com/news-release/2025/05/07/3075714/0/en/CLINUVEL-recruits-200-patients-in-Phase-III-vitiligo-trial-CUV105.html",
+        "publisher": "GlobeNewswire",
+        "published_at": "2025-05-07",
+        "source_type": "news",
+        "snippet": "The study enrolled 200 patients and first results are expected in 2H 2026."
+      },
+      {
+        "title": "CLINUVEL introduces vitiligo program at AAD 2025",
+        "url": "https://www.clinuvel.com/2025/03/clinuvel-introduces-groundbreaking-vitiligo-program-at-the-worlds-biggest-dermatology-meeting-aad-2025-20250304/",
+        "publisher": "CLINUVEL",
+        "published_at": "2025-03-04",
+        "source_type": "company_release",
+        "snippet": "Management emphasized a broader melanocortin and photomedicine platform."
+      }
+    ]
+  },
+  "industry_agent": {
+    "summary": "CUV sits in specialty pharma / orphan disease with a real commercial base in EPP and a larger but more competitive optionality set in vitiligo and adjacent pigment disorders.",
+    "market_structure": "The EPP market is niche and specialist-led with limited direct competition, while vitiligo is commercially larger but already populated by approved therapies such as Opzelura.",
+    "peer_candidates": [
+      {
+        "ticker": "ORPH",
+        "name": "OrphanDerm",
+        "region": "US",
+        "market_cap": 650000000,
+        "business_model": "specialty pharma orphan disease",
+        "ev_to_revenue": 4.8,
+        "pe_fy1": 19.0
+      }
+    ],
+    "sources": [
+      {
+        "title": "EMA Scenesse EPAR",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse",
+        "publisher": "EMA",
+        "published_at": null,
+        "source_type": "regulator",
+        "snippet": "Scenesse is authorized in the EU for prevention of phototoxicity in adult EPP patients."
+      },
+      {
+        "title": "FDA approves topical treatment addressing repigmentation in vitiligo patients aged 12 and older",
+        "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older",
+        "publisher": "FDA",
+        "published_at": "2022-07-18",
+        "source_type": "regulator",
+        "snippet": "Opzelura became the first FDA-approved topical treatment for repigmentation in vitiligo patients aged 12 and older."
+      }
+    ]
+  },
+  "business_model_agent": {
+    "section_markdown": "CLINUVEL is best understood today as a profitable orphan-drug franchise built around SCENESSE, with the strategic question focused on whether that franchise can support a broader photomedicine and vitiligo platform. The current economic base is commercial rather than purely clinical-option value, which makes the stock structurally different from typical small-cap biotech names.",
+    "key_points": [
+      "Commercial base is real and profitable",
+      "Revenue concentration still sits heavily around SCENESSE"
+    ],
+    "citations": [
+      "https://www.clinuvel.com/wp-content/uploads/2026/02/20260226-half-year-results-presentation.pdf"
+    ]
+  },
+  "industry_analysis_agent": {
+    "section_markdown": "CUV's moat in EPP is based on specialist familiarity, orphan-disease approvals, and operational know-how in a small market. The optionality is larger in vitiligo, but that market is more competitive and already has approved therapies, so the real question is whether CUV can prove differentiated clinical and commercial relevance rather than merely entering an attractive category.",
+    "key_points": [
+      "EPP niche is defensible",
+      "Vitiligo is the main re-rating battleground"
+    ],
+    "citations": [
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse",
+      "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older"
+    ]
+  },
+  "historical_financials_agent": {
+    "section_markdown": "The historical financial record is meaningfully stronger than a typical small-cap biotech: revenue scaled from A$48.5m in FY2021 to A$105.3m in FY2025, net profit reached A$36.2m in FY2025, and cash reserves climbed to A$224.1m before rising again to A$233.0m at H1 FY26. The main near-term complication is that H1 FY26 showed profit pressure as expansion spending rose faster than revenue.",
+    "key_points": [
+      "Profitable small-cap biotech economics are unusual",
+      "Cash is a major part of the equity case"
+    ],
+    "citations": [
+      "https://www.clinuvel.com/investor/financial-summary/",
+      "https://www.clinuvel.com/wp-content/uploads/2026/02/20260226-appendix-4d-half-year-report.pdf"
+    ]
+  },
+  "forecast_agent": {
+    "base_case": {
+      "revenue_growth": 0.08,
+      "ebit_margin": 0.34,
+      "fcf_conversion": 0.75
+    },
+    "bull_case": {
+      "revenue_growth": 0.14,
+      "ebit_margin": 0.38,
+      "fcf_conversion": 0.82
+    },
+    "bear_case": {
+      "revenue_growth": 0.02,
+      "ebit_margin": 0.25,
+      "fcf_conversion": 0.60
+    },
+    "narrative": "The 6-12 month setup depends on two things happening together: the SCENESSE franchise continuing to compound enough to validate the self-financed expansion model, and the market assigning higher probability to CUV105 / vitiligo optionality as the 2H 2026 data window approaches.",
+    "citations": [
+      "https://www.globenewswire.com/news-release/2025/05/07/3075714/0/en/CLINUVEL-recruits-200-patients-in-Phase-III-vitiligo-trial-CUV105.html",
+      "https://www.clinuvel.com/wp-content/uploads/2026/02/20260226-half-year-results-presentation.pdf"
+    ]
+  },
+  "valuation_agent": {
+    "section_markdown": "Valuation should be framed as a cash-backed operating franchise plus probability-weighted optionality. With cash equal to roughly half the market capitalisation, investors are paying a modest enterprise value for a profitable orphan-drug business. The main question is how much additional value should be assigned to the vitiligo platform before formal data arrive; relative valuation is therefore a useful cross-check rather than the sole anchor.",
+    "key_points": [
+      "Cash is a major downside buffer",
+      "The market is still paying little for platform optionality"
+    ],
+    "citations": [
+      "https://www.asx.com.au/markets/company/cuv",
+      "https://www.clinuvel.com/investor/financial-summary/"
+    ]
+  },
+  "catalysts_risks_agent": {
+    "catalysts_markdown": "Hard catalysts are the CUV105 Phase III data window in 2H 2026, evidence that expansion spending is translating into sustained franchise growth, and any sign that management can broaden the approved or commercial footprint of SCENESSE. Soft catalysts are a shift in perception toward viewing CUV as more than a niche orphan annuity.",
+    "risks_markdown": "Key risks are concentration in SCENESSE, pipeline monetisation failure in vitiligo, and ongoing cost growth that prevents earnings from reflecting underlying revenue progress. Governance is not a live red flag from the current evidence pack, but it still needs deeper annual-report work.",
+    "catalysts": [
+      {
+        "name": "CUV105 read-through",
+        "timing": "2H 2026",
+        "probability": 0.6,
+        "per_share_impact": 2.0
+      },
+      {
+        "name": "Franchise leverage proof",
+        "timing": "next 2 results",
+        "probability": 0.55,
+        "per_share_impact": 1.2
+      }
+    ],
+    "risks": [
+      {
+        "name": "SCENESSE concentration",
+        "probability": 0.35,
+        "per_share_impact": -1.8
+      },
+      {
+        "name": "Vitiligo optionality disappoints",
+        "probability": 0.4,
+        "per_share_impact": -1.5
+      }
+    ],
+    "citations": [
+      "https://www.globenewswire.com/news-release/2025/05/07/3075714/0/en/CLINUVEL-recruits-200-patients-in-Phase-III-vitiligo-trial-CUV105.html",
+      "https://www.clinuvel.com/wp-content/uploads/2026/02/20260226-appendix-4d-half-year-report.pdf"
+    ]
+  },
+  "thesis_agent": {
+    "rating": "Buy",
+    "variant_view": "The market still frames CUV mostly as a niche orphan annuity, while the more important view is that it is a profitable cash-backed franchise with a dated path to platform re-rating if vitiligo credibility keeps improving.",
+    "why_now": "The next 6-12 months should provide enough operating and clinical evidence to force a clearer decision on whether the market should capitalise platform value before formal Phase III readout.",
+    "section_markdown": "Buy CUV because investors are underweighting both the balance-sheet protection and the probability that the stock starts to be valued as more than a cash-rich single-product orphan franchise. The path to rerating is not abstract: it runs through continued SCENESSE resilience plus a visibly approaching 2H 2026 vitiligo catalyst window.",
+    "citations": [
+      "https://www.clinuvel.com/wp-content/uploads/2026/02/20260226-half-year-results-presentation.pdf",
+      "https://www.globenewswire.com/news-release/2025/05/07/3075714/0/en/CLINUVEL-recruits-200-patients-in-Phase-III-vitiligo-trial-CUV105.html"
+    ]
+  },
+  "assembly_agent": {
+    "summary": "Assembled report successfully from seeded CUV evidence.",
+    "items": []
+  },
+  "citation_verifier": {
+    "passed": true,
+    "unsupported_claims": [],
+    "notes": "Each section retained at least one supporting citation from the seed pack."
+  },
+  "red_team_agent": {
+    "counter_case": "The market may be right to treat CUV as a cash-rich single-product orphan franchise if vitiligo optionality never becomes clearly differentiated or commercial.",
+    "open_questions": [
+      "How differentiated is CUV105 vs existing vitiligo options on efficacy, convenience, and commercial positioning?",
+      "Will expansion spending convert into cleaner earnings leverage over the next two reporting periods?"
+    ]
+  }
+}
