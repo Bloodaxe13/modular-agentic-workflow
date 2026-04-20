@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from typing import Any, Dict, List, Optional, Literal
+from typing import Any, Dict, List, Literal, Optional
 
 from pydantic import BaseModel, Field
 
@@ -27,7 +27,7 @@ class ResponsesRuntimeConfig(BaseModel):
     default_model: str = 'gpt-5.4'
     web_model: str = 'gpt-5.4-mini'
     default_reasoning_effort: Optional[Literal['minimal', 'low', 'medium', 'high']] = 'medium'
-    max_output_tokens: Optional[int] = 4000
+    max_output_tokens: Optional[int] = 12000
 
 
 class ResearchRunRequest(BaseModel):

@@ -3,11 +3,14 @@ from __future__ import annotations
 from pathlib import Path
 from typing import List
 
+from backend.app.runtime_core import ArtifactRecord, WorkflowRun, WorkflowRunState
+
 from .openai_executor import OpenAIResponsesExecutor
 from .prompt_registry import load_agent_prompt_registry
 from .responses_runtime import build_responses_request
 from .runner import GSResearchRunner
 from .schemas import AgentExecutionPreview, AgentRequestPreview, ResearchRunPreview, ResearchRunRequest, ResponsesRuntimeConfig
+from .workflow import build_workflow_graph, resolve_execution_order
 
 
 class GSResearchOrchestrator:
@@ -17,12 +20,8 @@ class GSResearchOrchestrator:
         self.artifact_root = Path(artifact_root) if artifact_root is not None else Path(__file__).resolve().parents[3] / 'runs'
 
     def preview_run(self, run_request: ResearchRunRequest) -> ResearchRunPreview:
-        ordered_agents: List[str] = [
-            'filings_agent', 'market_data_agent', 'news_sentiment_agent', 'industry_agent',
-            'business_model_agent', 'industry_analysis_agent', 'historical_financials_agent', 'forecast_agent',
-            'valuation_agent', 'catalysts_risks_agent', 'thesis_agent', 'assembly_agent',
-            'citation_verifier', 'consistency_checker', 'red_team_agent',
-        ]
+        graph = build_workflow_graph()
+        ordered_agents = resolve_execution_order(graph)
         previews: List[AgentRequestPreview] = []
         for agent_name in ordered_agents:
             spec = self.registry[agent_name]
